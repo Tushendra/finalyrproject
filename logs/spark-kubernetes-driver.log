@@ -1,0 +1,174 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2.5.2/cache
+The jars for the packages stored in: /root/.ivy2.5.2/jars
+com.microsoft.azure#azure-storage added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-db9c8192-7938-4da6-aaec-fe12917651e4;1.0
+	confs: [default]
+	found com.microsoft.azure#azure-storage;7.0.1 in central
+	found com.fasterxml.jackson.core#jackson-core;2.6.0 in central
+	found org.slf4j#slf4j-api;1.7.12 in central
+	found org.apache.commons#commons-lang3;3.4 in central
+	found com.microsoft.azure#azure-keyvault-core;1.0.0 in central
+	found com.google.guava#guava;20.0 in central
+downloading https://repo1.maven.org/maven2/com/microsoft/azure/azure-storage/7.0.1/azure-storage-7.0.1.jar ...
+	[SUCCESSFUL ] com.microsoft.azure#azure-storage;7.0.1!azure-storage.jar (117ms)
+downloading https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.0/jackson-core-2.6.0.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.core#jackson-core;2.6.0!jackson-core.jar(bundle) (71ms)
+downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.12/slf4j-api-1.7.12.jar ...
+	[SUCCESSFUL ] org.slf4j#slf4j-api;1.7.12!slf4j-api.jar (54ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.4/commons-lang3-3.4.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-lang3;3.4!commons-lang3.jar (80ms)
+downloading https://repo1.maven.org/maven2/com/microsoft/azure/azure-keyvault-core/1.0.0/azure-keyvault-core-1.0.0.jar ...
+	[SUCCESSFUL ] com.microsoft.azure#azure-keyvault-core;1.0.0!azure-keyvault-core.jar (65ms)
+downloading https://repo1.maven.org/maven2/com/google/guava/guava/20.0/guava-20.0.jar ...
+	[SUCCESSFUL ] com.google.guava#guava;20.0!guava.jar(bundle) (211ms)
+:: resolution report :: resolve 4217ms :: artifacts dl 608ms
+	:: modules in use:
+	com.fasterxml.jackson.core#jackson-core;2.6.0 from central in [default]
+	com.google.guava#guava;20.0 from central in [default]
+	com.microsoft.azure#azure-keyvault-core;1.0.0 from central in [default]
+	com.microsoft.azure#azure-storage;7.0.1 from central in [default]
+	org.apache.commons#commons-lang3;3.4 from central in [default]
+	org.slf4j#slf4j-api;1.7.12 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   6   |   6   |   6   |   0   ||   6   |   6   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-db9c8192-7938-4da6-aaec-fe12917651e4
+	confs: [default]
+	6 artifacts copied, 0 already retrieved (3900kB/56ms)
+25/11/08 17:09:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/11/08 17:09:50 INFO SparkContext: Running Spark version 4.1.0-preview2
+25/11/08 17:09:50 INFO SparkContext: OS info Linux, 5.15.0-1098-azure, amd64
+25/11/08 17:09:50 INFO SparkContext: Java version 17.0.17+10-Debian-1deb12u1
+25/11/08 17:09:50 INFO ResourceUtils: ==============================================================
+25/11/08 17:09:50 INFO ResourceUtils: No custom resources configured for spark.driver.
+25/11/08 17:09:50 INFO ResourceUtils: ==============================================================
+25/11/08 17:09:50 INFO SparkContext: Submitted application: CallCentreCSATAnalytics
+25/11/08 17:09:50 INFO SecurityManager: Changing view acls to: root,spark
+25/11/08 17:09:50 INFO SecurityManager: Changing modify acls to: root,spark
+25/11/08 17:09:50 INFO SecurityManager: Changing view acls groups to: root,spark
+25/11/08 17:09:50 INFO SecurityManager: Changing modify acls groups to: root,spark
+25/11/08 17:09:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root, spark groups with view permissions: EMPTY; users with modify permissions: root, spark; groups with modify permissions: EMPTY; RPC SSL disabled
+25/11/08 17:09:50 INFO Utils: Successfully started service 'sparkDriver' on port 36759.
+25/11/08 17:09:50 INFO SparkEnv: Registering MapOutputTracker
+25/11/08 17:09:50 INFO SparkEnv: Registering BlockManagerMaster
+25/11/08 17:09:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+25/11/08 17:09:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+25/11/08 17:09:50 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+25/11/08 17:09:50 INFO DiskBlockManager: Created local directory at /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/blockmgr-20700978-220f-4649-b99c-724c2e6190cd
+25/11/08 17:09:50 INFO SparkEnv: Registering OutputCommitCoordinator
+25/11/08 17:09:51 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+25/11/08 17:09:51 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+25/11/08 17:09:51 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar at spark://market-analytics-job-driver:36759/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar at spark://market-analytics-job-driver:36759/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar at spark://market-analytics-job-driver:36759/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar at spark://market-analytics-job-driver:36759/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar at spark://market-analytics-job-driver:36759/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar at spark://market-analytics-job-driver:36759/jars/com.google.guava_guava-20.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar at file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Copying /root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-storage-7.0.1.jar
+25/11/08 17:09:51 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar at file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Copying /root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.fasterxml.jackson.core_jackson-core-2.6.0.jar
+25/11/08 17:09:51 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar at file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Copying /root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.slf4j_slf4j-api-1.7.12.jar
+25/11/08 17:09:51 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar at file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.apache.commons_commons-lang3-3.4.jar
+25/11/08 17:09:51 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar at file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Copying /root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-keyvault-core-1.0.0.jar
+25/11/08 17:09:51 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar at file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Copying /root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.google.guava_guava-20.0.jar
+25/11/08 17:09:51 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+25/11/08 17:09:51 INFO ResourceProfile: Limiting resource is cpu
+25/11/08 17:09:51 INFO ResourceProfileManager: Added ResourceProfile id: 0
+25/11/08 17:09:51 INFO SecurityManager: Changing view acls to: root,spark
+25/11/08 17:09:51 INFO SecurityManager: Changing modify acls to: root,spark
+25/11/08 17:09:51 INFO SecurityManager: Changing view acls groups to: root,spark
+25/11/08 17:09:51 INFO SecurityManager: Changing modify acls groups to: root,spark
+25/11/08 17:09:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root, spark groups with view permissions: EMPTY; users with modify permissions: root, spark; groups with modify permissions: EMPTY; RPC SSL disabled
+25/11/08 17:09:51 INFO Executor: Starting executor ID driver on host market-analytics-job-driver
+25/11/08 17:09:51 INFO Executor: OS info Linux, 5.15.0-1098-azure, amd64
+25/11/08 17:09:51 INFO Executor: Java version 17.0.17+10-Debian-1deb12u1
+25/11/08 17:09:51 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+25/11/08 17:09:51 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@2027a8c1 for default.
+25/11/08 17:09:51 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: /root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-keyvault-core-1.0.0.jar
+25/11/08 17:09:51 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: /root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.google.guava_guava-20.0.jar
+25/11/08 17:09:51 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: /root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.fasterxml.jackson.core_jackson-core-2.6.0.jar
+25/11/08 17:09:51 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: /root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.apache.commons_commons-lang3-3.4.jar
+25/11/08 17:09:51 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: /root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-storage-7.0.1.jar
+25/11/08 17:09:51 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: /root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.slf4j_slf4j-api-1.7.12.jar
+25/11/08 17:09:51 INFO Executor: Fetching spark://market-analytics-job-driver:36759/jars/com.google.guava_guava-20.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO TransportClientFactory: Successfully created connection to market-analytics-job-driver/10.244.1.17:36759 after 39 ms (0 ms spent in bootstraps)
+25/11/08 17:09:51 INFO Utils: Fetching spark://market-analytics-job-driver:36759/jars/com.google.guava_guava-20.0.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp5718591991301781448.tmp
+25/11/08 17:09:51 INFO Utils: /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp5718591991301781448.tmp has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.google.guava_guava-20.0.jar
+25/11/08 17:09:51 INFO Executor: Adding file:/var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.google.guava_guava-20.0.jar to class loader default
+25/11/08 17:09:51 INFO Executor: Fetching spark://market-analytics-job-driver:36759/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Fetching spark://market-analytics-job-driver:36759/jars/org.slf4j_slf4j-api-1.7.12.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp10836662834322118987.tmp
+25/11/08 17:09:51 INFO Utils: /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp10836662834322118987.tmp has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.slf4j_slf4j-api-1.7.12.jar
+25/11/08 17:09:51 INFO Executor: Adding file:/var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.slf4j_slf4j-api-1.7.12.jar to class loader default
+25/11/08 17:09:51 INFO Executor: Fetching spark://market-analytics-job-driver:36759/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Fetching spark://market-analytics-job-driver:36759/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp17938886091552576047.tmp
+25/11/08 17:09:51 INFO Utils: /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp17938886091552576047.tmp has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-keyvault-core-1.0.0.jar
+25/11/08 17:09:51 INFO Executor: Adding file:/var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-keyvault-core-1.0.0.jar to class loader default
+25/11/08 17:09:51 INFO Executor: Fetching spark://market-analytics-job-driver:36759/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Fetching spark://market-analytics-job-driver:36759/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp12707172578363774347.tmp
+25/11/08 17:09:51 INFO Utils: /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp12707172578363774347.tmp has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.fasterxml.jackson.core_jackson-core-2.6.0.jar
+25/11/08 17:09:51 INFO Executor: Adding file:/var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.fasterxml.jackson.core_jackson-core-2.6.0.jar to class loader default
+25/11/08 17:09:51 INFO Executor: Fetching spark://market-analytics-job-driver:36759/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762621790296
+25/11/08 17:09:51 INFO Utils: Fetching spark://market-analytics-job-driver:36759/jars/com.microsoft.azure_azure-storage-7.0.1.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp17793212507112878699.tmp
+25/11/08 17:09:52 INFO Utils: /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp17793212507112878699.tmp has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-storage-7.0.1.jar
+25/11/08 17:09:52 INFO Executor: Adding file:/var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/com.microsoft.azure_azure-storage-7.0.1.jar to class loader default
+25/11/08 17:09:52 INFO Executor: Fetching spark://market-analytics-job-driver:36759/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762621790296
+25/11/08 17:09:52 INFO Utils: Fetching spark://market-analytics-job-driver:36759/jars/org.apache.commons_commons-lang3-3.4.jar to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp15846982012398610078.tmp
+25/11/08 17:09:52 INFO Utils: /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/fetchFileTemp15846982012398610078.tmp has been previously copied to /var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.apache.commons_commons-lang3-3.4.jar
+25/11/08 17:09:52 INFO Executor: Adding file:/var/data/spark-2e11f84f-0648-4b43-ad11-0872c38909b9/spark-79e78d1b-0670-46ee-b02a-5fa70dbc551c/userFiles-8bc2e118-8ed9-4a7e-951b-708636a585c2/org.apache.commons_commons-lang3-3.4.jar to class loader default
+25/11/08 17:09:52 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 36345.
+25/11/08 17:09:52 INFO NettyBlockTransferService: Server created on market-analytics-job-driver:36345
+25/11/08 17:09:52 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/11/08 17:09:52 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, market-analytics-job-driver, 36345, None)
+25/11/08 17:09:52 INFO BlockManagerMasterEndpoint: Registering block manager market-analytics-job-driver:36345 with 434.4 MiB RAM, BlockManagerId(driver, market-analytics-job-driver, 36345, None)
+25/11/08 17:09:52 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, market-analytics-job-driver, 36345, None)
+25/11/08 17:09:52 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, market-analytics-job-driver, 36345, None)
+✅ Spark session started with connection string authentication
+✅ Data loaded successfully. Initial row count: 70
+root
+ |-- ID: string (nullable = true)
+ |-- Customer Name: string (nullable = true)
+ |-- Sentiment: string (nullable = true)
+ |-- CSAT Score: string (nullable = true)
+ |-- Call Timestamp: string (nullable = true)
+ |-- Reason: string (nullable = true)
+ |-- City: string (nullable = true)
+ |-- State: string (nullable = true)
+ |-- Channel: string (nullable = true)
+ |-- Response Time: string (nullable = true)
+ |-- Call Duration (Minutes): string (nullable = true)
+ |-- Call Center: string (nullable = true)
+
+✅ Data cleaning complete. Final row count: 70
+✅ Feature assembly done
++----------+----------------------+
+|CSAT_Score|features              |
++----------+----------------------+
+|8.0       |[14.0,1.0,3.0,1.0,2.0]|
+|5.0       |[32.0,1.0,0.0,0.0,0.0]|
+|3.0       |[6.0,1.0,0.0,1.0,3.0] |
+|4.0       |[26.0,0.0,1.0,3.0,0.0]|
+|8.0       |[26.0,1.0,2.0,2.0,0.0]|
++----------+----------------------+
+only showing top 5 rows
+✅ Model training complete
+Coefficients: [-0.004890196459984788,0.4977756253313214,1.2296788172779805,-0.12505460474075075,-0.3643979994272685]
+Intercept: 3.949126139162037
+R-squared: 0.6065232744473779
+✅ Spark session stopped

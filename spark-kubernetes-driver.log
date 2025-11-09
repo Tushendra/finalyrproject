@@ -1,0 +1,347 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/opt/spark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2.5.2/cache
+The jars for the packages stored in: /root/.ivy2.5.2/jars
+com.microsoft.azure#azure-storage added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-11734483-4470-4a4c-9ed9-84bd570a40c7;1.0
+	confs: [default]
+	found com.microsoft.azure#azure-storage;7.0.1 in central
+	found com.fasterxml.jackson.core#jackson-core;2.6.0 in central
+	found org.slf4j#slf4j-api;1.7.12 in central
+	found org.apache.commons#commons-lang3;3.4 in central
+	found com.microsoft.azure#azure-keyvault-core;1.0.0 in central
+	found com.google.guava#guava;20.0 in central
+downloading https://repo1.maven.org/maven2/com/microsoft/azure/azure-storage/7.0.1/azure-storage-7.0.1.jar ...
+	[SUCCESSFUL ] com.microsoft.azure#azure-storage;7.0.1!azure-storage.jar (150ms)
+downloading https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.0/jackson-core-2.6.0.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.core#jackson-core;2.6.0!jackson-core.jar(bundle) (82ms)
+downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.12/slf4j-api-1.7.12.jar ...
+	[SUCCESSFUL ] org.slf4j#slf4j-api;1.7.12!slf4j-api.jar (58ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.4/commons-lang3-3.4.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-lang3;3.4!commons-lang3.jar (94ms)
+downloading https://repo1.maven.org/maven2/com/microsoft/azure/azure-keyvault-core/1.0.0/azure-keyvault-core-1.0.0.jar ...
+	[SUCCESSFUL ] com.microsoft.azure#azure-keyvault-core;1.0.0!azure-keyvault-core.jar (57ms)
+downloading https://repo1.maven.org/maven2/com/google/guava/guava/20.0/guava-20.0.jar ...
+	[SUCCESSFUL ] com.google.guava#guava;20.0!guava.jar(bundle) (171ms)
+:: resolution report :: resolve 5110ms :: artifacts dl 631ms
+	:: modules in use:
+	com.fasterxml.jackson.core#jackson-core;2.6.0 from central in [default]
+	com.google.guava#guava;20.0 from central in [default]
+	com.microsoft.azure#azure-keyvault-core;1.0.0 from central in [default]
+	com.microsoft.azure#azure-storage;7.0.1 from central in [default]
+	org.apache.commons#commons-lang3;3.4 from central in [default]
+	org.slf4j#slf4j-api;1.7.12 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   6   |   6   |   6   |   0   ||   6   |   6   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-11734483-4470-4a4c-9ed9-84bd570a40c7
+	confs: [default]
+	6 artifacts copied, 0 already retrieved (3900kB/42ms)
+25/11/07 15:55:55 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/11/07 15:55:58 INFO SparkContext: Running Spark version 4.1.0-preview2
+25/11/07 15:55:58 INFO SparkContext: OS info Linux, 5.15.0-1098-azure, amd64
+25/11/07 15:55:58 INFO SparkContext: Java version 17.0.16+8-Debian-1deb12u1
+25/11/07 15:55:58 INFO ResourceUtils: ==============================================================
+25/11/07 15:55:58 INFO ResourceUtils: No custom resources configured for spark.driver.
+25/11/07 15:55:58 INFO ResourceUtils: ==============================================================
+25/11/07 15:55:58 INFO SparkContext: Submitted application: CallCentreCSATAnalytics
+25/11/07 15:55:58 INFO SecurityManager: Changing view acls to: root,spark
+25/11/07 15:55:58 INFO SecurityManager: Changing modify acls to: root,spark
+25/11/07 15:55:58 INFO SecurityManager: Changing view acls groups to: root,spark
+25/11/07 15:55:58 INFO SecurityManager: Changing modify acls groups to: root,spark
+25/11/07 15:55:58 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root, spark groups with view permissions: EMPTY; users with modify permissions: root, spark; groups with modify permissions: EMPTY; RPC SSL disabled
+25/11/07 15:55:58 INFO Utils: Successfully started service 'sparkDriver' on port 35153.
+25/11/07 15:55:58 INFO SparkEnv: Registering MapOutputTracker
+25/11/07 15:55:58 INFO SparkEnv: Registering BlockManagerMaster
+25/11/07 15:55:58 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+25/11/07 15:55:58 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+25/11/07 15:55:58 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+25/11/07 15:55:58 INFO DiskBlockManager: Created local directory at /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/blockmgr-559df4ef-9c31-4be2-8a5f-05fe5978ddfd
+25/11/07 15:55:58 INFO SparkEnv: Registering OutputCommitCoordinator
+25/11/07 15:55:59 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+25/11/07 15:55:59 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+25/11/07 15:55:59 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar at spark://market-analytics-job-driver:35153/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar at spark://market-analytics-job-driver:35153/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar at spark://market-analytics-job-driver:35153/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar at spark://market-analytics-job-driver:35153/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar at spark://market-analytics-job-driver:35153/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO SparkContext: Added JAR file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar at spark://market-analytics-job-driver:35153/jars/com.google.guava_guava-20.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar at file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: Copying /root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-storage-7.0.1.jar
+25/11/07 15:55:59 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar at file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: Copying /root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.fasterxml.jackson.core_jackson-core-2.6.0.jar
+25/11/07 15:55:59 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar at file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: Copying /root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.slf4j_slf4j-api-1.7.12.jar
+25/11/07 15:55:59 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar at file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: Copying /root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.apache.commons_commons-lang3-3.4.jar
+25/11/07 15:55:59 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar at file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: Copying /root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-keyvault-core-1.0.0.jar
+25/11/07 15:55:59 INFO SparkContext: Added file file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar at file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: Copying /root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.google.guava_guava-20.0.jar
+25/11/07 15:55:59 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+25/11/07 15:55:59 INFO ResourceProfile: Limiting resource is cpu
+25/11/07 15:55:59 INFO ResourceProfileManager: Added ResourceProfile id: 0
+25/11/07 15:55:59 INFO SecurityManager: Changing view acls to: root,spark
+25/11/07 15:55:59 INFO SecurityManager: Changing modify acls to: root,spark
+25/11/07 15:55:59 INFO SecurityManager: Changing view acls groups to: root,spark
+25/11/07 15:55:59 INFO SecurityManager: Changing modify acls groups to: root,spark
+25/11/07 15:55:59 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root, spark groups with view permissions: EMPTY; users with modify permissions: root, spark; groups with modify permissions: EMPTY; RPC SSL disabled
+25/11/07 15:55:59 INFO Executor: Starting executor ID driver on host market-analytics-job-driver
+25/11/07 15:55:59 INFO Executor: OS info Linux, 5.15.0-1098-azure, amd64
+25/11/07 15:55:59 INFO Executor: Java version 17.0.16+8-Debian-1deb12u1
+25/11/07 15:55:59 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+25/11/07 15:55:59 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@1cf3f47d for default.
+25/11/07 15:55:59 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: /root/.ivy2.5.2/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-keyvault-core-1.0.0.jar
+25/11/07 15:55:59 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: /root/.ivy2.5.2/jars/com.google.guava_guava-20.0.jar has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.google.guava_guava-20.0.jar
+25/11/07 15:55:59 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: /root/.ivy2.5.2/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.fasterxml.jackson.core_jackson-core-2.6.0.jar
+25/11/07 15:55:59 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: /root/.ivy2.5.2/jars/org.apache.commons_commons-lang3-3.4.jar has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.apache.commons_commons-lang3-3.4.jar
+25/11/07 15:55:59 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: /root/.ivy2.5.2/jars/com.microsoft.azure_azure-storage-7.0.1.jar has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-storage-7.0.1.jar
+25/11/07 15:55:59 INFO Executor: Fetching file:///root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO Utils: /root/.ivy2.5.2/jars/org.slf4j_slf4j-api-1.7.12.jar has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.slf4j_slf4j-api-1.7.12.jar
+25/11/07 15:55:59 INFO Executor: Fetching spark://market-analytics-job-driver:35153/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar with timestamp 1762530957951
+25/11/07 15:55:59 INFO TransportClientFactory: Successfully created connection to market-analytics-job-driver/10.244.0.23:35153 after 78 ms (0 ms spent in bootstraps)
+25/11/07 15:55:59 INFO Utils: Fetching spark://market-analytics-job-driver:35153/jars/com.fasterxml.jackson.core_jackson-core-2.6.0.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp5996518579675302609.tmp
+25/11/07 15:56:00 INFO Utils: /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp5996518579675302609.tmp has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.fasterxml.jackson.core_jackson-core-2.6.0.jar
+25/11/07 15:56:00 INFO Executor: Adding file:/var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.fasterxml.jackson.core_jackson-core-2.6.0.jar to class loader default
+25/11/07 15:56:00 INFO Executor: Fetching spark://market-analytics-job-driver:35153/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar with timestamp 1762530957951
+25/11/07 15:56:00 INFO Utils: Fetching spark://market-analytics-job-driver:35153/jars/com.microsoft.azure_azure-keyvault-core-1.0.0.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp3347179749861100496.tmp
+25/11/07 15:56:00 INFO Utils: /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp3347179749861100496.tmp has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-keyvault-core-1.0.0.jar
+25/11/07 15:56:00 INFO Executor: Adding file:/var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-keyvault-core-1.0.0.jar to class loader default
+25/11/07 15:56:00 INFO Executor: Fetching spark://market-analytics-job-driver:35153/jars/com.microsoft.azure_azure-storage-7.0.1.jar with timestamp 1762530957951
+25/11/07 15:56:00 INFO Utils: Fetching spark://market-analytics-job-driver:35153/jars/com.microsoft.azure_azure-storage-7.0.1.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp659990383188023783.tmp
+25/11/07 15:56:00 INFO Utils: /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp659990383188023783.tmp has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-storage-7.0.1.jar
+25/11/07 15:56:00 INFO Executor: Adding file:/var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.microsoft.azure_azure-storage-7.0.1.jar to class loader default
+25/11/07 15:56:00 INFO Executor: Fetching spark://market-analytics-job-driver:35153/jars/com.google.guava_guava-20.0.jar with timestamp 1762530957951
+25/11/07 15:56:00 INFO Utils: Fetching spark://market-analytics-job-driver:35153/jars/com.google.guava_guava-20.0.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp8802113561097823744.tmp
+25/11/07 15:56:00 INFO Utils: /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp8802113561097823744.tmp has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.google.guava_guava-20.0.jar
+25/11/07 15:56:00 INFO Executor: Adding file:/var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/com.google.guava_guava-20.0.jar to class loader default
+25/11/07 15:56:00 INFO Executor: Fetching spark://market-analytics-job-driver:35153/jars/org.slf4j_slf4j-api-1.7.12.jar with timestamp 1762530957951
+25/11/07 15:56:00 INFO Utils: Fetching spark://market-analytics-job-driver:35153/jars/org.slf4j_slf4j-api-1.7.12.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp10347592972813034629.tmp
+25/11/07 15:56:00 INFO Utils: /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp10347592972813034629.tmp has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.slf4j_slf4j-api-1.7.12.jar
+25/11/07 15:56:00 INFO Executor: Adding file:/var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.slf4j_slf4j-api-1.7.12.jar to class loader default
+25/11/07 15:56:00 INFO Executor: Fetching spark://market-analytics-job-driver:35153/jars/org.apache.commons_commons-lang3-3.4.jar with timestamp 1762530957951
+25/11/07 15:56:00 INFO Utils: Fetching spark://market-analytics-job-driver:35153/jars/org.apache.commons_commons-lang3-3.4.jar to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp6792971016534952121.tmp
+25/11/07 15:56:00 INFO Utils: /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/fetchFileTemp6792971016534952121.tmp has been previously copied to /var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.apache.commons_commons-lang3-3.4.jar
+25/11/07 15:56:00 INFO Executor: Adding file:/var/data/spark-0eb8732f-73e6-4c00-bbc9-97fe8ecc4ae6/spark-0a20f2ab-5473-42c3-a53d-2621e5897934/userFiles-0a228186-18c2-4296-8337-90e924456a58/org.apache.commons_commons-lang3-3.4.jar to class loader default
+25/11/07 15:56:00 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 36867.
+25/11/07 15:56:00 INFO NettyBlockTransferService: Server created on market-analytics-job-driver:36867
+25/11/07 15:56:00 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/11/07 15:56:00 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, market-analytics-job-driver, 36867, None)
+25/11/07 15:56:00 INFO BlockManagerMasterEndpoint: Registering block manager market-analytics-job-driver:36867 with 434.4 MiB RAM, BlockManagerId(driver, market-analytics-job-driver, 36867, None)
+25/11/07 15:56:00 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, market-analytics-job-driver, 36867, None)
+25/11/07 15:56:00 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, market-analytics-job-driver, 36867, None)
+✅ Spark session started
+Traceback (most recent call last):
+  File "/opt/spark/work-dir/process-data.py", line 67, in <module>
+    .csv(input_path)
+     ^^^^^^^^^^^^^^^
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/readwriter.py", line 838, in csv
+  File "/opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/java_gateway.py", line 1362, in __call__
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 288, in deco
+  File "/opt/spark/python/lib/py4j-0.10.9.9-src.zip/py4j/protocol.py", line 327, in get_return_value
+py4j.protocol.Py4JJavaError: An error occurred while calling o39.csv.
+: java.nio.file.AccessDeniedException: Operation failed: "Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.", 403, HEAD, https://fystaccountbits.dfs.core.windows.net/bitsprojectfy/?upn=false&action=getAccessControl&timeout=90
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.checkException(AzureBlobFileSystem.java:1384)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.getFileStatus(AzureBlobFileSystem.java:611)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.getFileStatus(AzureBlobFileSystem.java:599)
+	at org.apache.hadoop.fs.FileSystem.exists(FileSystem.java:1862)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.exists(AzureBlobFileSystem.java:1177)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$checkAndGlobPathIfNecessary$4(DataSource.scala:814)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$checkAndGlobPathIfNecessary$4$adapted(DataSource.scala:812)
+	at ... run in separate thread using org.apache.spark.util.ThreadUtils ... ()
+	at org.apache.spark.sql.execution.datasources.DataSource$.checkAndGlobPathIfNecessary(DataSource.scala:819)
+	at org.apache.spark.sql.execution.datasources.DataSource.checkAndGlobPathIfNecessary(DataSource.scala:580)
+	at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:422)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.org$apache$spark$sql$catalyst$analysis$ResolveDataSource$$loadV1BatchSource(ResolveDataSource.scala:143)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.$anonfun$applyOrElse$2(ResolveDataSource.scala:61)
+	at scala.Option.getOrElse(Option.scala:201)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:61)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:45)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:139)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:86)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:139)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:416)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:135)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:131)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp(AnalysisHelper.scala:112)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp$(AnalysisHelper.scala:111)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUp(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:45)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:43)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$2(RuleExecutor.scala:248)
+	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+	at scala.collection.immutable.List.foldLeft(List.scala:79)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:245)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1$adapted(RuleExecutor.scala:237)
+	at scala.collection.immutable.List.foreach(List.scala:334)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:237)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.org$apache$spark$sql$catalyst$analysis$Analyzer$$executeSameContext(Analyzer.scala:325)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:321)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:220)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:321)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:285)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:207)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:89)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:207)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:236)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:91)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:122)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:84)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:313)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:423)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:313)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:220)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:312)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:111)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:148)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:285)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:660)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:285)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:284)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:111)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1375)
+	at org.apache.spark.util.Utils$.getTryWithCallerStacktrace(Utils.scala:1436)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:58)
+	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:122)
+	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:81)
+	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)
+	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:108)
+	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:57)
+	at org.apache.spark.sql.DataFrameReader.csv(DataFrameReader.scala:392)
+	at org.apache.spark.sql.classic.DataFrameReader.csv(DataFrameReader.scala:258)
+	at org.apache.spark.sql.classic.DataFrameReader.csv(DataFrameReader.scala:57)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	Suppressed: org.apache.spark.util.Utils$OriginalTryStackTraceException: Full stacktrace of original doTryWithCallerStacktrace caller
+		at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.checkException(AzureBlobFileSystem.java:1384)
+		at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.getFileStatus(AzureBlobFileSystem.java:611)
+		at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.getFileStatus(AzureBlobFileSystem.java:599)
+		at org.apache.hadoop.fs.FileSystem.exists(FileSystem.java:1862)
+		at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.exists(AzureBlobFileSystem.java:1177)
+		at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$checkAndGlobPathIfNecessary$4(DataSource.scala:814)
+		at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$checkAndGlobPathIfNecessary$4$adapted(DataSource.scala:812)
+		at ... run in separate thread using org.apache.spark.util.ThreadUtils ... ()
+		at org.apache.spark.sql.execution.datasources.DataSource$.checkAndGlobPathIfNecessary(DataSource.scala:819)
+		at org.apache.spark.sql.execution.datasources.DataSource.checkAndGlobPathIfNecessary(DataSource.scala:580)
+		at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:422)
+		at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.org$apache$spark$sql$catalyst$analysis$ResolveDataSource$$loadV1BatchSource(ResolveDataSource.scala:143)
+		at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.$anonfun$applyOrElse$2(ResolveDataSource.scala:61)
+		at scala.Option.getOrElse(Option.scala:201)
+		at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:61)
+		at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:45)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:139)
+		at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:86)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:139)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:416)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:135)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:131)
+		at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:37)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp(AnalysisHelper.scala:112)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp$(AnalysisHelper.scala:111)
+		at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUp(LogicalPlan.scala:37)
+		at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:45)
+		at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:43)
+		at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$2(RuleExecutor.scala:248)
+		at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+		at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+		at scala.collection.immutable.List.foldLeft(List.scala:79)
+		at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:245)
+		at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1$adapted(RuleExecutor.scala:237)
+		at scala.collection.immutable.List.foreach(List.scala:334)
+		at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:237)
+		at org.apache.spark.sql.catalyst.analysis.Analyzer.org$apache$spark$sql$catalyst$analysis$Analyzer$$executeSameContext(Analyzer.scala:325)
+		at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:321)
+		at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:220)
+		at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:321)
+		at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:285)
+		at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:207)
+		at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:89)
+		at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:207)
+		at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:236)
+		at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:91)
+		at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:122)
+		at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:84)
+		at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:313)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:423)
+		at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:313)
+		at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:220)
+		at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:312)
+		at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:111)
+		at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:148)
+		at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:285)
+		at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:660)
+		at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:285)
+		at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+		at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:284)
+		at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:111)
+		at scala.util.Try$.apply(Try.scala:217)
+		at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1375)
+		at org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)
+		at org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)
+		... 23 more
+Caused by: Operation failed: "Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.", 403, HEAD, https://fystaccountbits.dfs.core.windows.net/bitsprojectfy/?upn=false&action=getAccessControl&timeout=90
+	at org.apache.hadoop.fs.azurebfs.services.AbfsRestOperation.completeExecute(AbfsRestOperation.java:231)
+	at org.apache.hadoop.fs.azurebfs.services.AbfsRestOperation.lambda$execute$0(AbfsRestOperation.java:191)
+	at org.apache.hadoop.fs.statistics.impl.IOStatisticsBinding.measureDurationOfInvocation(IOStatisticsBinding.java:494)
+	at org.apache.hadoop.fs.statistics.impl.IOStatisticsBinding.trackDurationOfInvocation(IOStatisticsBinding.java:465)
+	at org.apache.hadoop.fs.azurebfs.services.AbfsRestOperation.execute(AbfsRestOperation.java:189)
+	at org.apache.hadoop.fs.azurebfs.services.AbfsClient.getAclStatus(AbfsClient.java:911)
+	at org.apache.hadoop.fs.azurebfs.services.AbfsClient.getAclStatus(AbfsClient.java:892)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystemStore.getIsNamespaceEnabled(AzureBlobFileSystemStore.java:358)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystemStore.getFileStatus(AzureBlobFileSystemStore.java:932)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.getFileStatus(AzureBlobFileSystem.java:609)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.getFileStatus(AzureBlobFileSystem.java:599)
+	at org.apache.hadoop.fs.FileSystem.exists(FileSystem.java:1862)
+	at org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem.exists(AzureBlobFileSystem.java:1177)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$checkAndGlobPathIfNecessary$4(DataSource.scala:814)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$checkAndGlobPathIfNecessary$4$adapted(DataSource.scala:812)
+	at org.apache.spark.util.ThreadUtils$.$anonfun$parmap$2(ThreadUtils.scala:433)
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:687)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:467)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1395)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165)
+
+org.apache.spark.SparkUserAppException: User application exited with 1
+	at org.apache.spark.deploy.PythonRunner$.main(PythonRunner.scala:127)
+	at org.apache.spark.deploy.PythonRunner.main(PythonRunner.scala)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.apache.spark.deploy.JavaMainApplication.start(SparkApplication.scala:52)
+	at org.apache.spark.deploy.SparkSubmit.org$apache$spark$deploy$SparkSubmit$$runMain(SparkSubmit.scala:1028)
+	at org.apache.spark.deploy.SparkSubmit.doRunMain$1(SparkSubmit.scala:203)
+	at org.apache.spark.deploy.SparkSubmit.submit(SparkSubmit.scala:226)
+	at org.apache.spark.deploy.SparkSubmit.doSubmit(SparkSubmit.scala:95)
+	at org.apache.spark.deploy.SparkSubmit$$anon$2.doSubmit(SparkSubmit.scala:1144)
+	at org.apache.spark.deploy.SparkSubmit$.main(SparkSubmit.scala:1153)
+	at org.apache.spark.deploy.SparkSubmit.main(SparkSubmit.scala)

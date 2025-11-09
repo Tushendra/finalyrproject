@@ -1,0 +1,92 @@
+apiVersion: sparkoperator.k8s.io/v1beta2
+kind: SparkApplication
+metadata:
+  name: market-analytics-job
+  namespace: default
+spec:
+  type: Python
+  mode: cluster
+  image: "tushbitscontainerreg.azurecr.io/spark-analytics:v3"
+  mainApplicationFile: "local:///opt/spark/work-dir/process-data.py"
+  sparkVersion: "4.1.0-preview2"
+
+  sparkConf:
+    # prevent Spark from downloading packages
+    spark.jars.packages: ""
+    spark.jars: ""
+    spark.submit.pyFiles: ""
+
+    # ensure ADLS Gen2 works with Hadoop
+    spark.hadoop.fs.abfss.impl: "org.apache.hadoop.fs.azurebfs.AzureBlobFileSystem"
+    spark.hadoop.fs.AbstractFileSystem.abfss.impl: "org.apache.hadoop.fs.azurebfs.Abfs"
+
+    # Enable Spark UI + Event Logging (ADLS Gen2)
+    spark.ui.enabled: "true"
+    spark.ui.showConsoleProgress: "true"
+    spark.ui.prometheus.enabled: "true"
+    spark.eventLog.enabled: "true"
+    spark.eventLog.dir: "abfss://bitsprojectfy@fystaccountbits.dfs.core.windows.net/spark-events"
+    spark.history.fs.logDirectory: "abfss://bitsprojectfy@fystaccountbits.dfs.core.windows.net/spark-events"
+
+    # Keep job UI & metrics longer
+    spark.driver.blockForUI: "true"
+    spark.cleaner.referenceTracking.cleanCheckpoints: "false"
+
+    # Retain more completed job data in UI
+    spark.driver.extraJavaOptions: "-Dspark.ui.retainedJobs=50 -Dspark.ui.retainedStages=50 -Dspark.ui.retainedTasks=1000"
+    spark.executor.extraJavaOptions: "-Dspark.ui.retainedJobs=50 -Dspark.ui.retainedStages=50 -Dspark.ui.retainedTasks=1000"
+
+    # UI/port configs
+    spark.driver.port: "2222"
+    spark.driver.blockManager.port: "7079"
+
+  restartPolicy:
+    type: Never
+    onFailureRetries: 0
+    onSubmissionFailureRetries: 0
+
+  driver:
+    cores: 1
+    memory: "2g"
+    serviceAccount: spark-driver
+    # ✅ Removed duplicate 'spark-ui' port (operator adds one automatically)
+    env:
+      - name: SPARK_UI_ENABLED
+        value: "true"
+      - name: SPARK_DRIVER_BLOCK_FOR_UI
+        value: "true"
+      - name: SPARK_JARS_PACKAGES
+        value: ""
+      - name: SPARK_SUBMIT_ARGS
+        value: ""
+      - name: PYSPARK_SUBMIT_ARGS
+        value: ""
+      - name: AZURE_STORAGE_CONNECTION_STRING
+        valueFrom:
+          secretKeyRef:
+            name: azure-storage-secret
+            key: connection-string
+    # Keep driver pod alive longer so you can inspect the UI
+    terminationGracePeriodSeconds: 600
+
+  executor:
+    cores: 1
+    instances: 2
+    memory: "2g"
+    serviceAccount: spark-driver
+    env:
+      - name: SPARK_UI_ENABLED
+        value: "true"
+      - name: SPARK_DRIVER_BLOCK_FOR_UI
+        value: "true"
+      - name: SPARK_JARS_PACKAGES
+        value: ""
+      - name: SPARK_SUBMIT_ARGS
+        value: ""
+      - name: PYSPARK_SUBMIT_ARGS
+        value: ""
+      - name: AZURE_STORAGE_CONNECTION_STRING
+        valueFrom:
+          secretKeyRef:
+            name: azure-storage-secret
+            key: connection-string

@@ -1,0 +1,6 @@
+client_id       = "3ed6483b-82ff-435b-aec2-6a5ed5718304"
+client_secret   = "fGj8Q~YFBuLQbyVYfMyAKLT166HyuPVXUiGi3cp2"
+tenant_id       = "fdb8226d-a84d-4a27-8ec2-4b96d19e7d2f"
+subscription_id = "0dcd07cb-857b-4051-b731-49434b245455"
+storage_account_name = "fystaccountbits"
+resource_group_name = "finalyearproject-bits"
